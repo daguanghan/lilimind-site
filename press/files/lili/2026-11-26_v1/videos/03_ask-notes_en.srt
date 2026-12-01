@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:02,000
+Missed a word?
+
+2
+00:00:02,000 --> 00:00:06,000
+Missed something? Ask Lili
+
+3
+00:00:06,000 --> 00:00:11,000
+An answer in seconds, captions keep going
+
+4
+00:00:11,000 --> 00:00:16,000
+Session ends. Notes are written.
+
+5
+00:00:16,000 --> 00:00:22,000
+Key points, chapters and to-dos
+
+6
+00:00:22,000 --> 00:00:24,600
+Search Lili on the App Store
+
