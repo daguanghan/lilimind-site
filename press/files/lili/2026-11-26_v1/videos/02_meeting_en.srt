@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:02,000
+Meeting in two languages?
+
+2
+00:00:02,000 --> 00:00:05,000
+Their words, in your language
+
+3
+00:00:05,000 --> 00:00:11,000
+Your next point, ready on the right
+
+4
+00:00:11,000 --> 00:00:17,000
+Hints appear when the talk pauses
+
+5
+00:00:17,000 --> 00:00:21,000
+Tell people when captions are on
+
+6
+00:00:21,000 --> 00:00:23,600
+Search Lili on the App Store
+

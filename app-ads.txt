@@ -1,0 +1,4 @@
+# app-ads.txt for lilimind.com
+# Lists the ad sellers authorised to sell ads in Lilimind apps.
+# Lines are added here when an ad network account is set up.
+google.com, pub-6008252488579583, DIRECT, f08c47fec0942fa0
