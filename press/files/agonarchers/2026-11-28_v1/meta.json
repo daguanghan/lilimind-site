@@ -1,0 +1,111 @@
+{
+ "work": "agonarchers",
+ "name": "Agon Archers: Myth Merge",
+ "version": "2026-11-28_v1",
+ "date": "2026-11-28",
+ "status": "coming soon (pre-release)",
+ "files": [
+  {
+   "file": "README_说明.md",
+   "bytes": 3879
+  },
+  {
+   "file": "prompts_提示词.md",
+   "bytes": 2293
+  },
+  {
+   "file": "images/01_iphone_heroes.jpg",
+   "bytes": 746776
+  },
+  {
+   "file": "images/02_iphone_classes.jpg",
+   "bytes": 491041
+  },
+  {
+   "file": "images/03_iphone_powers.jpg",
+   "bytes": 359143
+  },
+  {
+   "file": "images/04_iphone_merge.jpg",
+   "bytes": 744064
+  },
+  {
+   "file": "images/05_iphone_boss.jpg",
+   "bytes": 590902
+  },
+  {
+   "file": "images/06_iphone_3d.jpg",
+   "bytes": 563154
+  },
+  {
+   "file": "images/11_ipad_heroes.jpg",
+   "bytes": 806256
+  },
+  {
+   "file": "images/12_ipad_classes.jpg",
+   "bytes": 610051
+  },
+  {
+   "file": "images/13_ipad_powers.jpg",
+   "bytes": 395893
+  },
+  {
+   "file": "images/14_ipad_merge.jpg",
+   "bytes": 724627
+  },
+  {
+   "file": "images/15_ipad_boss.jpg",
+   "bytes": 728468
+  },
+  {
+   "file": "images/16_ipad_3d.jpg",
+   "bytes": 717951
+  },
+  {
+   "file": "images/31_xhs-3x4_heroes.jpg",
+   "bytes": 268991
+  },
+  {
+   "file": "images/34_xhs-3x4_merge.jpg",
+   "bytes": 264174
+  },
+  {
+   "file": "images/36_xhs-3x4_3d.jpg",
+   "bytes": 196655
+  },
+  {
+   "file": "images/41_square_heroes.jpg",
+   "bytes": 154477
+  },
+  {
+   "file": "images/46_square_3d.jpg",
+   "bytes": 115702
+  },
+  {
+   "file": "videos/01_trailer_en-sub.jpg",
+   "bytes": 205827
+  },
+  {
+   "file": "videos/01_trailer_en-sub.mp4",
+   "bytes": 8636588
+  },
+  {
+   "file": "videos/01_trailer_nosub.jpg",
+   "bytes": 188243
+  },
+  {
+   "file": "videos/01_trailer_nosub.mp4",
+   "bytes": 8521257
+  },
+  {
+   "file": "copy/en.md",
+   "bytes": 3628
+  },
+  {
+   "file": "copy/zh.md",
+   "bytes": 2882
+  }
+ ],
+ "total_bytes": 26042922,
+ "review": "Approved 2026-11-28"
+}

@@ -1,0 +1,260 @@
+{
+ "product": "lili",
+ "version": "2026-11-26_v1",
+ "date": "2026-11-26",
+ "review": {
+  "result": "approved",
+  "date": "2026-11-28"
+ },
+ "files": [
+  {
+   "path": "README_说明.md",
+   "bytes": 6413,
+   "sha256": "1361214dc6a0e3312038d992d208647fb3d808b4401ee8c0646a6fc9fd772fab"
+  },
+  {
+   "path": "prompts_提示词.md",
+   "bytes": 4908,
+   "sha256": "f6ab167339de0362a16a6eccd0e35fd6ef0dc43c40ebd3dd4b4789a22ab2804a"
+  },
+  {
+   "path": "images/01_store-en_captions.png",
+   "bytes": 861211,
+   "sha256": "6d36141f6b7b3431755d206e47bb17a69e331ccfd15ce64d94b0420fd4cfeee7",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/02_store-en_prepare.png",
+   "bytes": 823293,
+   "sha256": "30b1734128da9014678e674ad3e1aac46f37fd4e4418072c04843d772bf8ec84",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/03_store-en_hints.png",
+   "bytes": 801448,
+   "sha256": "ed5fd7a34c7b2ef5cb11dee6c91b9d2ca921558b17060977e38fba090a0f8811",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/04_store-en_notes.png",
+   "bytes": 799949,
+   "sha256": "944d11d129948cd1370caa6a5bfb72839c57741af8993be00bb7c8a0b81e8a71",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/05_store-en_course-file.png",
+   "bytes": 811900,
+   "sha256": "64d96ab01d1de32133d49ae44b56b60e276d65ee4b56569c3ff307af4a9ac461",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/06_store-en_privacy.png",
+   "bytes": 829840,
+   "sha256": "9dfd5c14e50c24ec4584abea2f4a7f3a09e435125453931e7a886d7d28f24080",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/21_store-zh_captions.png",
+   "bytes": 847369,
+   "sha256": "35477383dd10337b42c0a9ab4cd814c5d9c88adb4545fc53f21a4347c414217a",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/22_store-zh_prepare.png",
+   "bytes": 795965,
+   "sha256": "77bde622a19f064ace1b491945d73c7dce7197ffd40d98917858e02073a0008a",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/23_store-zh_hints.png",
+   "bytes": 792719,
+   "sha256": "6368706feb20781ae53f5f3a79af07059e3f6ef17f2334e6b29cbc808162b404",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/24_store-zh_notes.png",
+   "bytes": 740924,
+   "sha256": "f7e09b1089551e4cc85de22baf1f988659d8fda05c10e3485d548b679680ba48",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/25_store-zh_course-file.png",
+   "bytes": 761686,
+   "sha256": "75e81c47e48a41eb3d011662d072d51797b4f1a23931951b9f21fe393f8bbbe3",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/26_store-zh_privacy.png",
+   "bytes": 806534,
+   "sha256": "b24072187a7f1fc5574ba22784f5331433c6ecf824a88bc8b0e137f5b27a8c13",
+   "width": 1320,
+   "height": 2868
+  },
+  {
+   "path": "images/31_xhs-cover-3x4_lecture.jpg",
+   "bytes": 149417,
+   "sha256": "8c6af7fbe6f7b5016ff74e6df12c8b0c20169b1a62478647ee8deb512ef62b84",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "path": "images/32_xhs-cover-3x4_meeting.jpg",
+   "bytes": 196285,
+   "sha256": "9ce916aa65729d9652824dc3bfcb1865d66ac52e98abce74afc58aeed628c86d",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "path": "images/33_xhs-cover-3x4_ask-notes.jpg",
+   "bytes": 195403,
+   "sha256": "0c5a4f303e4fa9c971928a2db4e683ceb17685e8a2f9f7b0f33fb5dba4cd2c59",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "path": "videos/01_lecture_en-sub.jpg",
+   "bytes": 175171,
+   "sha256": "a7a5244ed563c70db7980d6b9c7d7e7e37b8167c3af1089062429016a4c6fd17",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/01_lecture_en-sub.mp4",
+   "bytes": 2022074,
+   "sha256": "a1b24f6d75657def9d879cc62b0a95ebc601b895f8db95552e4c7f118bd3b61d",
+   "duration_s": 23.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "burned-in English"
+  },
+  {
+   "path": "videos/01_lecture_en.srt",
+   "bytes": 386,
+   "sha256": "483d6fd65f99822ebac2a5aaa704673b63f97b800a666b0f8be71c86c9548666"
+  },
+  {
+   "path": "videos/01_lecture_nosub.jpg",
+   "bytes": 175171,
+   "sha256": "a7a5244ed563c70db7980d6b9c7d7e7e37b8167c3af1089062429016a4c6fd17",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/01_lecture_nosub.mp4",
+   "bytes": 1940599,
+   "sha256": "578e6d3ab627fbe782d17125b68772cd06ca2c4a089ac183f68254577a623e6e",
+   "duration_s": 23.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "none"
+  },
+  {
+   "path": "videos/02_meeting_en-sub.jpg",
+   "bytes": 244101,
+   "sha256": "1d0713bf39fd1c5910d1e5efbcb4203ebb3226c1087cab4ea5c2a234dac2a8bd",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/02_meeting_en-sub.mp4",
+   "bytes": 1532581,
+   "sha256": "9c5cb9981008835efd54d94bd0eb770daf0eef6707ad565bc78109edc5b03f5a",
+   "duration_s": 23.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "burned-in English"
+  },
+  {
+   "path": "videos/02_meeting_en.srt",
+   "bytes": 386,
+   "sha256": "67eda947f79212829996802de9a2bc88967ca20d54a772a6f7ac6b076fbfae7a"
+  },
+  {
+   "path": "videos/02_meeting_nosub.jpg",
+   "bytes": 244101,
+   "sha256": "1d0713bf39fd1c5910d1e5efbcb4203ebb3226c1087cab4ea5c2a234dac2a8bd",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/02_meeting_nosub.mp4",
+   "bytes": 1447709,
+   "sha256": "725f22d458efeadda981095b494ca6d20ce45a6c3db1120a8aa95c927870123a",
+   "duration_s": 23.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "none"
+  },
+  {
+   "path": "videos/03_ask-notes_en-sub.jpg",
+   "bytes": 225589,
+   "sha256": "cff3504cb141918cd5702935cf99bc14f5ce05b185efbf0d2adbefc2e750d868",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/03_ask-notes_en-sub.mp4",
+   "bytes": 2379385,
+   "sha256": "ea0cb94cc44ad8a57df6c6be1a3e3d8ab11e62dfc935bfa939d1739a7634adea",
+   "duration_s": 24.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "burned-in English"
+  },
+  {
+   "path": "videos/03_ask-notes_en.srt",
+   "bytes": 376,
+   "sha256": "cbfe4d786250e54e4e97f38990c71835a3a3b9b44621bb778967f8f89c79d40c"
+  },
+  {
+   "path": "videos/03_ask-notes_nosub.jpg",
+   "bytes": 225589,
+   "sha256": "cff3504cb141918cd5702935cf99bc14f5ce05b185efbf0d2adbefc2e750d868",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "videos/03_ask-notes_nosub.mp4",
+   "bytes": 2268349,
+   "sha256": "863788ad311261f15641b8246c9612dd4cb0a70e99400866c44b9813ed196360",
+   "duration_s": 24.6,
+   "width": 1080,
+   "height": 1920,
+   "video": "H.264",
+   "audio": "AAC",
+   "captions": "none"
+  },
+  {
+   "path": "copy/en.md",
+   "bytes": 3798,
+   "sha256": "ebc444f7a57d70bf01659801da732b38a47a7d89b973283b2ad81dac19170ca8"
+  },
+  {
+   "path": "copy/zh.md",
+   "bytes": 5566,
+   "sha256": "b9916c73dc3f56e84b75bef68321567c3470ddfdba037c7da79347096f108037"
+  }
+ ],
+ "total_bytes": 23116195
+}
